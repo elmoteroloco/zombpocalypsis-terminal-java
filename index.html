@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Bunker Inventory System v2.0 - Java Edition</title>
+        <link rel="icon" type="image/gif" href="favicon/rojo_500.gif" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div id="terminal">
+            <div id="header">
+                <pre id="logo">
+********************************
+*                              *
+*      d88b  .o88b. d8b   db   *
+*      `8P' d8P  Y8 888o  88   *
+*       88  8P      88V8o 88   *
+*       88  8b      88 V8o88   *
+*   db. 88  Y8b  d8 88  V888   *
+*   Y8888P   `Y88P' VP   V8P   *
+*                              *
+********************************</pre
+                >
+                <div id="connection-status">
+                    Bunker Inventory System v2.0 :: Status |
+                    <span class="error">Desconectado</span>
+                </div>
+                <div>Escribí 'ayuda' para ver los comandos disponibles.</div>
+            </div>
+            <div id="output" aria-live="polite"></div>
+            <div class="input-line">
+                <span id="prompt" class="prompt">></span>
+                <input type="text" id="input" autofocus autocomplete="off" />
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
